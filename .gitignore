@@ -1,0 +1,9 @@
+# Only publish reviewed files. Add new public paths explicitly.
+/*
+!/.gitignore
+!/README.md
+!/DESIGN.md
+!/LICENSE
+!/engine.mjs
+!/demo.mjs
+!/engine.test.mjs
